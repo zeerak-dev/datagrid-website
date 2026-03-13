@@ -1,0 +1,11 @@
+.docs {
+    padding: 80px;
+    color: #F8FAFC;
+}
+
+.endpoint {
+    margin-top: 30px;
+    padding: 20px;
+    background: #1E293B;
+    border-radius: 8px;
+}
