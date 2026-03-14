@@ -1,33 +1,16 @@
-export default function Features() {
+export default function Features({ title, subtitle, features }) {
     return (
         <section className="features">
-
-            <h2>Why Developers Choose DataGrid</h2>
-
+            <h2 className="fadeInUp fadeDelay1">{title}</h2>
+            <p className="fadeInUp fadeDelay2">{subtitle}</p>
             <div className="featureGrid">
-
-                <div className="featureCard">
-                    <h3>Real-Time Data</h3>
-                    <p>Access live product and pricing data from multiple sources instantly.</p>
-                </div>
-
-                <div className="featureCard">
-                    <h3>Developer Friendly</h3>
-                    <p>Clean JSON responses and powerful REST endpoints.</p>
-                </div>
-
-                <div className="featureCard">
-                    <h3>Fast Infrastructure</h3>
-                    <p>Built on modern cloud architecture optimized for speed.</p>
-                </div>
-
-                <div className="featureCard">
-                    <h3>Secure & Reliable</h3>
-                    <p>Enterprise grade reliability with global infrastructure.</p>
-                </div>
-
+                {features.map((feature, index) => (
+                    <div key={index} className="featureCard">
+                        <h3>{feature.title}</h3>
+                        <p>{feature.description}</p>
+                    </div>
+                ))}
             </div>
-
         </section>
     );
 }
