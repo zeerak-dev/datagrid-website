@@ -1,10 +1,9 @@
 export default function CodePreview() {
     return (
         <section className="codePreview">
+            <h2 className="fadeInUp">Simple API Response</h2>
 
-            <h2>Simple API Response</h2>
-
-            <div className="codeBlock">
+            <div className="codeBlock fadeInScale">
                 <pre>
                     {`{
   "status": "success",
@@ -13,7 +12,6 @@ export default function CodePreview() {
 }`}
                 </pre>
             </div>
-
         </section>
     );
 }

@@ -4,6 +4,123 @@
     box-sizing: border-box;
 }
 
+.featureCard {
+    background: #1E293B;
+    padding: 30px;
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.featureCard:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+}
+
+.primaryBtn,
+.secondaryBtn,
+.ctaButton {
+    transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+}
+
+.primaryBtn:hover,
+.secondaryBtn:hover,
+.ctaButton:hover {
+    transform: translateY(-2px);
+}
+
+.fadeDelay1 {
+    animation-delay: 0.2s;
+}
+
+.fadeDelay2 {
+    animation-delay: 0.4s;
+}
+
+.fadeDelay3 {
+    animation-delay: 0.6s;
+}
+
+.fadeDelay4 {
+    animation-delay: 0.8s;
+}
+
+.featureCard {
+    background: #1E293B;
+    padding: 30px;
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.featureCard:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+}
+
+.primaryBtn,
+.secondaryBtn,
+.ctaButton {
+    transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+}
+
+.primaryBtn:hover,
+.secondaryBtn:hover,
+.ctaButton:hover {
+    transform: translateY(-2px);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(24px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInScale {
+    from {
+        opacity: 0;
+        transform: scale(0.96);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.fadeIn,
+.fadeInUp,
+.fadeInScale {
+    opacity: 0;
+    animation-fill-mode: forwards;
+}
+
+.fadeIn {
+    animation: fadeIn 0.8s ease forwards;
+}
+
+.fadeInUp {
+    animation: fadeInUp 0.9s ease forwards;
+}
+
+.fadeInScale {
+    animation: fadeInScale 0.7s ease forwards;
+}
+
 body {
     font-family: Arial, sans-serif;
     background: #0B0F19;
@@ -39,6 +156,48 @@ body {
     color: white;
     border-radius: 6px;
     cursor: pointer;
+}
+
+.authButtons {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.authButtons a {
+    text-decoration: none;
+}
+
+.loginButton,
+.signupButton {
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+}
+
+.loginButton {
+    background: transparent;
+    border: 1px solid #22D3EE;
+    color: #22D3EE;
+}
+
+.loginButton:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(34, 211, 238, 0.2);
+}
+
+.signupButton {
+    background: #2563EB;
+    color: white;
+}
+
+.signupButton:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(37, 99, 235, 0.3);
 }
 
 /* HERO */
